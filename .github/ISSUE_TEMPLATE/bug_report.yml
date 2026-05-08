@@ -1,7 +1,6 @@
 name: Bug report
 description: Something in Head Start is broken or behaves unexpectedly.
 title: "[bug]: "
-type: Bug
 labels: ["bug"]
 body:
   - type: markdown

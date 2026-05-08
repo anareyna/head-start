@@ -1,7 +1,6 @@
 name: Feature request
 description: Suggest an enhancement, new block, component, or capability for Head Start.
 title: "[feature]: "
-type: Feature
 body:
   - type: markdown
     attributes:
